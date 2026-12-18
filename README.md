@@ -160,3 +160,15 @@ src/
 ---
 
 Built with obsession by Mohammed Abdul Rahman
+
+## Check the production build locally
+
+```bash
+npm ci
+npm run build
+npm run preview -- --host 127.0.0.1
+```
+
+`npm ci` uses the committed `package-lock.json`. Open the local URL printed by Vite; the preview serves `dist/` and is intended for local verification.
+
+Check the navigation, project links and contact controls at desktop and narrow mobile widths. Enable reduced motion in the operating system or browser and check that the page remains readable and usable. Run `npm run lint` separately to check source rules; a successful build alone does not establish that lint or these interaction checks pass.
